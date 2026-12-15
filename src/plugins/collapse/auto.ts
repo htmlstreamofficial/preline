@@ -1,9 +1,9 @@
-import HSAccordion from './core';
+import HSCollapse from './core';
 
 window.addEventListener('load', () => {
-	HSAccordion.autoInit();
+	HSCollapse.autoInit();
 });
 
 if (typeof window !== 'undefined') {
-	window.HSAccordion = HSAccordion;
+	window.HSCollapse = HSCollapse;
 }
